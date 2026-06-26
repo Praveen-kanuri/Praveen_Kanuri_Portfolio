@@ -1,6 +1,6 @@
 # Praveen Kumar Kanuri — Portfolio
 
-Personal portfolio site for Praveen Kumar Kanuri, Generative AI Engineer & Senior Data Scientist.
+Personal portfolio site for Praveen Kumar Kanuri, GenAI & AI Engineer / Senior Data Scientist.
 Built as a static site (no build step, no framework) and deployed via GitHub Pages.
 
 🔗 Live site: `https://<your-github-username>.github.io/Praveen_Kanuri_Portfolio/`
@@ -17,7 +17,8 @@ Built as a static site (no build step, no framework) and deployed via GitHub Pag
 │   ├── img/
 │   │   ├── profile.jpg       # Hero photo
 │   │   └── favicon.svg        # Site favicon (PK monogram)
-│   └── resume/               # Add your resume PDF here (see "Content to add" below)
+│   └── resume/
+│       └── Praveen_Kumar_Kanuri_Resume.pdf  # Downloadable resume
 ├── _config.yml              # Jekyll site metadata (title/description)
 ├── .nojekyll                # Tells GitHub Pages to serve files as-is, skipping Jekyll build
 └── README.md
@@ -45,20 +46,17 @@ This repo is configured for GitHub Pages out of the box:
 
 `.nojekyll` ensures GitHub Pages serves the static files directly without running them through Jekyll.
 
-## Content still to add
+## Content status
 
-The page structure, design, and copy are complete, but a few personal details are
-intentionally left as placeholders (marked with `<!-- TODO -->` comments in `index.html`)
-rather than invented:
+All content — experience, projects, skills, certifications, and education — is sourced
+directly from the resume at `assets/resume/Praveen_Kumar_Kanuri_Resume.pdf` and from
+`linkedin.com/in/praveen-kanuri` / `github.com/Praveen-kanuri`. Project cards show an
+employer + year attribution instead of repo links, since the featured work (OpsMate, CXO
+Chatbot, OnboardIQ, Sage, Healthcare Claims Denial Reduction) is proprietary enterprise
+software rather than open-source.
 
-- [ ] **Resume PDF** — add the file at `assets/resume/Praveen_Kumar_Kanuri_Resume.pdf`
-- [ ] **GitHub URL** — replace the placeholder `href="#"` on the "View GitHub" buttons
-- [ ] **LinkedIn URL** — replace the placeholder `href="#"` on the "View LinkedIn" buttons
-- [ ] **Per-project GitHub links** — add real repo links on each project card
-- [ ] **Experience details** — confirm exact job titles, employment dates, and achievement
-      metrics for each company (Vanguard, Dish Network, FIS, Citizens Bank, Wells Fargo, IKS Health)
-- [ ] **Certifications** — replace the 3 placeholder cards with real certifications
-- [ ] **Education** — replace the placeholder card with your real degree(s)
+If you add public personal projects later, give them their own cards with real GitHub
+links rather than reusing the employer-attribution pattern.
 
 ## Customization
 

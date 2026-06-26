@@ -704,6 +704,14 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 .project-body { padding: 26px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
 
+.project-employer {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
 .project-body h3 { font-size: 1.2rem; font-weight: 700; }
 
 .project-meta {
@@ -726,11 +734,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   border: 1px solid rgba(56, 189, 248, 0.2);
   padding: 4px 10px;
   border-radius: 999px;
-}
-
-.project-footer {
-  padding: 18px 26px;
-  border-top: 1px solid var(--border);
 }
 
 /* ---------- Skills ---------- */
